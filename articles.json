@@ -584,5 +584,42 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Overthinking Every Text Isn't Caution, It's a Habit You Can Break",
+    "slug": "stop-overthinking-texts-dating",
+    "meta_description": "A clinical psychologist explains how to stop overthinking every text from someone you're dating, with a ten-minute rule that works.",
+    "date": "December 02, 2026",
+    "date_iso": "2026-12-02",
+    "author": "Dr. Priya Sharma",
+    "image": "https://images.pexels.com/photos/1510154/pexels-photo-1510154.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "pewresearch.org",
+      "sagepub.com",
+      "apa.org"
+    ],
+    "posted_iso": "2026-12-02",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "Tinder's CEO Lasted Under a Year, and Daters Barely Blinked",
+    "slug": "tinder-ceo-exit-2022-dating-fatigue",
+    "meta_description": "Tinder's CEO exit in 2022 says less about one executive than about dating app fatigue. A psychologist explains what daters actually felt.",
+    "date": "September 19, 2022",
+    "date_iso": "2022-09-19",
+    "author": "Dr. Priya Sharma",
+    "image": "https://images.pexels.com/photos/5447319/pexels-photo-5447319.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "reuters.com",
+      "ir.mtch.com",
+      "pewresearch.org"
+    ],
+    "posted_iso": "2026-12-02",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
