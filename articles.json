@@ -689,5 +689,21 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Ghosted? The Silence Is a Verdict on Them, Not You",
+    "slug": "ghosting-psychology-why-people-disappear",
+    "meta_description": "Ghosting psychology explained by a clinical psychologist: why people disappear, what it reveals about them, and how to stop blaming yourself.",
+    "date": "December 07, 2026",
+    "date_iso": "2026-12-07",
+    "author": "Dr. Priya Sharma",
+    "image": "https://images.pexels.com/photos/3727472/pexels-photo-3727472.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "journals.sagepub.com"
+    ],
+    "posted_iso": "2026-12-07",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
