@@ -723,5 +723,40 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Boundaries Are Data, and Week Three Is When to Share Them",
+    "slug": "set-boundaries-early-new-relationship",
+    "meta_description": "A clinical psychologist explains how to set healthy boundaries early in a new relationship, with scripts, a real study, and mistakes to skip.",
+    "date": "December 09, 2026",
+    "date_iso": "2026-12-09",
+    "author": "Dr. Priya Sharma",
+    "image": "https://images.pexels.com/photos/4255388/pexels-photo-4255388.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "cdc.gov",
+      "pubmed.ncbi.nlm.nih.gov"
+    ],
+    "posted_iso": "2026-12-09",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "Bumble Cut 30 Percent of Staff and Admitted Swiping Is Broken",
+    "slug": "bumble-2024-layoffs-swipe-fatigue",
+    "meta_description": "Bumble's June 2024 layoffs and Whitney Wolfe Herd's return signaled that swipe fatigue is real. A psychologist on what it means for your dating life.",
+    "date": "October 11, 2024",
+    "date_iso": "2024-10-11",
+    "author": "Dr. Priya Sharma",
+    "image": "https://images.pexels.com/photos/13092014/pexels-photo-13092014.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "reuters.com",
+      "pewresearch.org"
+    ],
+    "posted_iso": "2026-12-09",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
