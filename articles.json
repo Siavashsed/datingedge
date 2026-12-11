@@ -776,5 +776,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Chemistry Gets You to the Second Date. Compatibility Keeps You There",
+    "slug": "chemistry-vs-compatibility-which-to-trust",
+    "meta_description": "Chemistry is a body reaction. Compatibility is how two lives fit. A psychologist explains what the research says and which one to trust when it counts.",
+    "date": "December 11, 2026",
+    "date_iso": "2026-12-11",
+    "author": "Dr. Priya Sharma",
+    "image": "https://images.pexels.com/photos/3967505/pexels-photo-3967505.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "pnas.org",
+      "journals.sagepub.com"
+    ],
+    "posted_iso": "2026-12-11",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
