@@ -810,5 +810,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Attachment Style Isn't Your Fault, But the Damage Is Yours",
+    "slug": "attachment-styles-wreck-relationships",
+    "meta_description": "Attachment styles explained by a clinical psychologist: how anxious and avoidant patterns quietly sabotage love, and what actually changes them.",
+    "date": "December 14, 2026",
+    "date_iso": "2026-12-14",
+    "author": "Dr. Priya Sharma",
+    "image": "https://images.pexels.com/photos/6669852/pexels-photo-6669852.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "psycnet.apa.org",
+      "pubmed.ncbi.nlm.nih.gov",
+      "sciencedirect.com"
+    ],
+    "posted_iso": "2026-12-14",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
