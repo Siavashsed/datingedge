@@ -828,5 +828,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Low Confidence on a First Date Looks Like Agreement, Not Nerves",
+    "slug": "first-date-over-agreeing-confidence-signal",
+    "meta_description": "First date mistakes that signal low confidence rarely look like nerves. A psychologist on the habits that actually give you away.",
+    "date": "December 15, 2026",
+    "date_iso": "2026-12-15",
+    "author": "Dr. Priya Sharma",
+    "image": "https://images.pexels.com/photos/6532978/pexels-photo-6532978.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "pewresearch.org",
+      "doi.org"
+    ],
+    "posted_iso": "2026-12-15",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
