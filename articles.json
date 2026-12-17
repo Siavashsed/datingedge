@@ -845,5 +845,41 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Boredom Looks Like Interest Until You Ask for Something",
+    "slug": "boredom-looks-like-interest",
+    "meta_description": "Bored people give you attention. Interested people give you effort. A clinical psychologist explains how to tell which one you're getting.",
+    "date": "December 17, 2026",
+    "date_iso": "2026-12-17",
+    "author": "Pippa Sennett",
+    "image": "https://images.pexels.com/photos/18906280/pexels-photo-18906280.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "pewresearch.org",
+      "gottman.com"
+    ],
+    "posted_iso": "2026-12-17",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "Bumble's 30% Layoff Shows Swiping Fatigue Is Now a Business Problem",
+    "slug": "bumble-layoffs-2024-dating-fatigue",
+    "meta_description": "Bumble cut about 30% of its staff in June 2024. A clinical psychologist explains what dating app fatigue means for daters and the industry.",
+    "date": "May 09, 2024",
+    "date_iso": "2024-05-09",
+    "author": "Dr. Priya Sharma",
+    "image": "https://images.pexels.com/photos/16234162/pexels-photo-16234162.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "pewresearch.org",
+      "reuters.com",
+      "ir.bumble.com"
+    ],
+    "posted_iso": "2026-12-17",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
