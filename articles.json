@@ -881,5 +881,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Constant Texting Is Quietly Killing the Spark",
+    "slug": "texting-too-much-kills-tension",
+    "meta_description": "Texting too much kills romantic tension by erasing the gaps where wanting happens. A clinical psychologist explains why, and what to do instead.",
+    "date": "December 21, 2026",
+    "date_iso": "2026-12-21",
+    "author": "Dr. Priya Sharma",
+    "image": "https://images.pexels.com/photos/4555321/pexels-photo-4555321.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "pubmed.ncbi.nlm.nih.gov",
+      "sciencedirect.com"
+    ],
+    "posted_iso": "2026-12-21",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
