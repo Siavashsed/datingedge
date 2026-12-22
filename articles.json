@@ -898,5 +898,21 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Stop Swapping Job Titles. First Dates Run on Follow-Ups",
+    "slug": "first-date-topics-real-connection",
+    "meta_description": "The first date conversation topics that create real connection, and why your follow-up question matters more than your opener.",
+    "date": "December 22, 2026",
+    "date_iso": "2026-12-22",
+    "author": "Pippa Sennett",
+    "image": "https://images.pexels.com/photos/6321940/pexels-photo-6321940.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "doi.org"
+    ],
+    "posted_iso": "2026-12-22",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
