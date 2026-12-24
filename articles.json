@@ -914,5 +914,42 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "One Honest Sentence Can Rescue a Bad First Impression",
+    "slug": "fix-bad-first-impression-after-date",
+    "meta_description": "Recover from a bad first impression by giving the other person new context, once, without begging. Here's what to say and when to stop.",
+    "date": "December 24, 2026",
+    "date_iso": "2026-12-24",
+    "author": "Alex Webb",
+    "image": "https://images.pexels.com/photos/8518694/pexels-photo-8518694.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "journals.sagepub.com",
+      "doi.org"
+    ],
+    "posted_iso": "2026-12-24",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "Tinder Adds Video Dates, and Your Chemistry Gets Tested Early",
+    "slug": "tinder-face-to-face-video-dating-2020",
+    "meta_description": "October 2020: Tinder's Face to Face video dating rolls out. Why a short call beats weeks of texting, and where it can mislead you.",
+    "date": "April 23, 2020",
+    "date_iso": "2020-04-23",
+    "author": "Sarah Kim",
+    "image": "https://images.pexels.com/photos/35754360/pexels-photo-35754360.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "tinderpressroom.com",
+      "hinge.co",
+      "pewresearch.org",
+      "doi.org"
+    ],
+    "posted_iso": "2026-12-24",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
