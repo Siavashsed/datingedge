@@ -968,5 +968,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Fifth Text Won't Get You the Answer You Want",
+    "slug": "anxious-attachment-talking-stage-fifth-text",
+    "meta_description": "Anxious attachment in the talking stage makes silence feel like an emergency. Here's how to cope without sending that fifth text.",
+    "date": "December 27, 2026",
+    "date_iso": "2026-12-27",
+    "author": "Sarah Kim",
+    "image": "https://images.pexels.com/photos/41474351/pexels-photo-41474351.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "doi.org",
+      "labs.psychology.illinois.edu"
+    ],
+    "posted_iso": "2026-12-27",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
