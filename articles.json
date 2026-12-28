@@ -985,5 +985,21 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Situationship Anxiety Is Waiting on One Plain Question",
+    "slug": "situationship-anxiety-asking-what-are-we",
+    "meta_description": "Situationship anxiety eases when you ask 'what are we?' with a clear want and a limit. Here's what to say and what to do with the answer.",
+    "date": "December 28, 2026",
+    "date_iso": "2026-12-28",
+    "author": "Alex Webb",
+    "image": "https://images.pexels.com/photos/4246241/pexels-photo-4246241.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "doi.org"
+    ],
+    "posted_iso": "2026-12-28",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
