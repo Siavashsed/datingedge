@@ -1001,5 +1001,21 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "That Electric Spark Might Just Be Your Nerves Talking",
+    "slug": "chemistry-or-anxiety-dating-spark",
+    "meta_description": "Chemistry or anxiety? Check how you feel between dates, not during them. Here's how to tell why someone feels so exciting.",
+    "date": "December 29, 2026",
+    "date_iso": "2026-12-29",
+    "author": "Jordan Lee",
+    "image": "https://images.pexels.com/photos/12405410/pexels-photo-12405410.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "doi.org"
+    ],
+    "posted_iso": "2026-12-29",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
