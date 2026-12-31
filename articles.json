@@ -1035,5 +1035,42 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Ask 'What Are We?' Once a No Would Change Things",
+    "slug": "what-are-we-conversation-timing",
+    "meta_description": "When to have the 'what are we?' conversation, what to say, and how to ask without sounding desperate or issuing a fake ultimatum.",
+    "date": "December 31, 2026",
+    "date_iso": "2026-12-31",
+    "author": "Pippa Sennett",
+    "image": "https://images.pexels.com/photos/36763293/pexels-photo-36763293.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "journals.sagepub.com",
+      "pewresearch.org",
+      "doi.org"
+    ],
+    "posted_iso": "2026-12-31",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "The White House Just Became Your Wingman. Read the Badge Carefully",
+    "slug": "dating-app-vaccine-badges-2021",
+    "meta_description": "Dating app vaccine badges arrived in May 2021 with White House backing. What they tell you about a match, and what they don't.",
+    "date": "March 24, 2021",
+    "date_iso": "2021-03-24",
+    "author": "Sarah Kim",
+    "image": "",
+    "outbound_links": [
+      "bidenwhitehouse.archives.gov",
+      "cdc.gov",
+      "pewresearch.org"
+    ],
+    "posted_iso": "2026-12-31",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
