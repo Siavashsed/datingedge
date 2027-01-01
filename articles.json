@@ -1072,5 +1072,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Ask 'What Are We?' Like Someone Who Can Hear No",
+    "slug": "what-are-we-without-feeling-needy",
+    "meta_description": "Asking 'what are we?' isn't needy. Say what you want, ask once, and decide what you'll do with the answer. Here's the wording.",
+    "date": "January 01, 2027",
+    "date_iso": "2027-01-01",
+    "author": "Pippa Sennett",
+    "image": "https://images.pexels.com/photos/6269891/pexels-photo-6269891.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "doi.org",
+      "pewresearch.org"
+    ],
+    "posted_iso": "2027-01-01",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
